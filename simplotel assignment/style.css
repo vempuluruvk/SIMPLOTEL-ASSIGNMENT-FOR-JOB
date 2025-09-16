@@ -1,0 +1,244 @@
+
+  
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #c99825, #c99825, #e26a88, #e26a88);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items:center;
+      padding: 12px 30px;
+      background-color: #f91515; 
+      
+    }
+
+    nav ul {
+      list-style: none;
+      display:flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+      font-size: 14px;
+      transition: color 0.3s ease;
+      margin-left: 20px;
+    
+    }
+
+    nav ul li a:hover {
+      color: white;
+    }
+
+    .menu-toggle {
+
+      font-size: 22px;
+      cursor: pointer;
+      margin-left: auto;
+    }
+
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      min-height: calc(100vh - 60px);
+    }
+
+    .hero-text {
+      flex: 1 1 50%;
+      background: linear-gradient(to right, #e0b759, #e8cb88, #e8cb88, #d47b91);
+      padding: 60px 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .hero-text h1 {
+      font-size: 28px;
+      letter-spacing: 3px;
+      margin-bottom: 20px;
+    }
+
+    .hero-text p {
+      font-size: 20px;
+      line-height: 1.5;
+      margin-bottom: 25px;
+      max-width: 500px;
+    }
+
+    .hero-text button {
+      width: 100px;
+      background-color: #f91515;
+      border-radius: 5pxs;
+      padding: 5px 10px;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .hero-text button:hover {
+      background-color: #d85a5a;
+    }
+
+    .hero-img {
+      flex: 1 1 50%;
+      background: url('images/image1.jpg') center/cover no-repeat;
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-end;
+      padding: 20px;
+    }
+
+    .hero-img span {
+      background: rgba(0, 0, 0, 0.7);
+      color: white;
+      padding: 8px 12px;
+      font-size: 12px;
+      border-radius: 5px;
+    }
+
+    .main-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 40px;
+  min-height: 100vh;
+  background: linear-gradient(to right, #e0b759, #ec98ad, #f28ca5, #d47b91);
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+
+.image-layout {
+  display: flex;
+  gap: 12px;
+}
+
+.left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.image-layout img {
+  border-radius: 6px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.left-column img:first-child {
+  width: 200px;
+  height: 250px;
+}
+
+.left-column img:last-child {
+  width: 200px;
+  height: 180px;
+}
+
+.right-column img {
+  width: 250px;
+  height: 440px;
+}
+
+.text-box {
+  background: #f91515;
+  padding: 40px;
+  color: black;
+  max-width: 400px;
+  border-radius: 6px;
+  flex: 1;
+}
+
+.text-box h2 {
+  font-size: 28px;
+  margin: 12px 0;
+}
+
+.text-box p {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.text-box a {
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: none;
+  color: rgb(6, 5, 5);
+  font-weight: bold;
+  font-size: 20px;
+}
+
+
+@media (max-width: 992px) {
+  .main-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .image-layout {
+    justify-content: center;
+  }
+
+  .text-box {
+    max-width: 100%;
+  }
+}
+
+    
+    @media (max-width: 768px) {
+      nav ul {
+        display: none;
+        flex-direction: column;
+        background: #f27474;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+        padding: 15px;
+      }
+
+      nav ul.active {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .hero {
+        flex-direction: column;
+      }
+
+      .hero-text, .hero-img {
+        flex: 1 1 100%;
+        min-height: 50vh;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-text h1 {
+        font-size: 22px;
+      }
+
+      .hero-text p {
+        font-size: 13px;
+      }
+
+      .hero-text button {
+        padding: 8px 20px;
+        font-size: 13px;
+      }
+    }
